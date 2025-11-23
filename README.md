@@ -1,4 +1,4 @@
-# 📊 Power-BI Executive Financial Report
+# 📊 Executive Financial Report (Power-BI)
 
 This project presents an interactive financial dashboard built in Power BI using the *Financial Sample* dataset.  
 The report provides an executive-level overview of company performance through key metrics such as profit trends, sales by product segment, regional profitability, and time-based comparisons.  
